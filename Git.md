@@ -20,6 +20,8 @@ git checkout -b fix-contact-page-layout
 ```Shell
 git add file-name-here
 
+git status    // check which file you will upload 
+
 git commit -m "commit message here"
 
 git push origin HEAD
