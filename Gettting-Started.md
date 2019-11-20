@@ -1,5 +1,3 @@
-<br />
-
 ## Install
 On your own directory, run this command
 
