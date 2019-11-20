@@ -9,7 +9,7 @@ git checkout -b your-branch-name
 ```
 
 ### sample
-```Shell  
+```Shell
 git checkout -b fix-contact-page-layout
 ```
 <br />
